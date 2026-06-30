@@ -1,0 +1,141 @@
+@font-face {
+  font-family: TTLakes;
+  src: url("fonts/TTLakes-Light.ttf");
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #ffffff;
+  width: 100%;
+  font-family: "TT Lakes", Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  width: 320px;
+  padding: 16px 16px 16px 16px;
+  color: #1b1c21;
+  background: #ffffff;
+  min-height: 100vh;
+  box-shadow: 
+  16px 0 52px 0#0E185033,
+  -2px 0 4px 0 #454F7E05;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+header {
+  display: flex;
+  gap: 16px;
+}
+
+.menu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu-header-left{
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+button {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: none;
+  cursor: pointer;
+}
+
+.menu-list {
+    margin: 0;
+    padding: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  position: relative;
+  margin: 0;
+  padding: 16px 0 16px 24px;
+  outline: none;
+}
+
+li::before {
+  content: "";
+  position: absolute;
+  left: -16px;
+  top: 10px;
+  width: 4px;
+  height: 32px;
+  background-color: #41F6D7;
+  border-radius: 0 4px 4px 0;
+  opacity: 0;
+}
+
+li:focus {
+  color: #7E7E82;
+}
+
+li:focus::before {
+  opacity: 1;
+}
+
+lang{
+  display: flex;
+  gap: 12px;
+}
+
+.lang input {
+    display: none;
+}
+
+.lang label {
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    color: #1B1C21;
+}
+
+.lang input:checked + label {
+    color: #7E7E82;
+}
+
+footer{
+  margin-top: 200px;
+}
+
+.footer-icons{
+  margin-bottom: 26px;
+  display: flex;
+  gap: 16px;
+}
+
+.email{
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.tel{
+  font-weight: 700;
+  font-size: 24px;
+  margin-bottom: 40px;
+}
+
+div,
+span,
+button,
+li{
+  cursor: pointer;
+}
+
